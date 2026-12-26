@@ -1,0 +1,49 @@
+main {
+  max-width: 520px;
+  margin: 48px auto;
+  padding: 0 20px;
+  text-align: left;
+}
+
+main h1 {
+  margin: 0 0 20px;
+}
+
+main form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+main input {
+  flex: 1;
+  padding: 8px 10px;
+  font: inherit;
+  font-size: 16px;
+  border: 1px solid #c9c7cf;
+  border-radius: 6px;
+}
+
+main button {
+  padding: 8px 14px;
+  font: inherit;
+  font-size: 16px;
+  border: 1px solid #2f6f73;
+  border-radius: 6px;
+  background: #2f6f73;
+  color: #fff;
+  cursor: pointer;
+}
+
+main ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+main li {
+  padding: 10px 12px;
+  border: 1px solid #e5e4e7;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
